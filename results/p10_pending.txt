@@ -1,0 +1,7 @@
+library_project=# \i /tmp/library_sql/p10_pending.sql
+           name           | setting | pending_restart
+--------------------------+---------+-----------------
+ shared_preload_libraries |         | t
+(1 row)
+
+library_project=#

@@ -1,0 +1,5 @@
+library_project=# \i /tmp/library_sql/p06_step3.sql
+SET
+psql:/tmp/library_sql/p06_step3.sql:7: ERROR:  permission denied for table books
+RESET
+library_project=#

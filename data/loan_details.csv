@@ -1,0 +1,4 @@
+loan_id,member,title,loan_date,due_date,status,fine_amount
+2,Dias Tulegenov,Pride and Prejudice,2026-07-01,2026-07-15,returned,5.00
+1,Aigerim Sadykova,1984,2026-08-01,2026-08-15,overdue,12.50
+3,Madina Kassenova,1984,2026-08-10,2026-08-25,returned,3.00

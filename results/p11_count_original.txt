@@ -1,0 +1,7 @@
+library_project=# \i /tmp/library_sql/p11_count_original.sql
+  database_name  | books_rows
+-----------------+------------
+ library_project |          3
+(1 row)
+
+library_project=#

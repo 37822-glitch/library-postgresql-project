@@ -1,0 +1,8 @@
+library_project=# \i /tmp/library_sql/p10_extension.sql
+CREATE EXTENSION
+      extname       | extversion
+--------------------+------------
+ pg_stat_statements | 1.10
+(1 row)
+
+library_project=#

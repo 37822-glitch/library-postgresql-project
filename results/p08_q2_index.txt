@@ -1,0 +1,3 @@
+library_project=# \i /tmp/library_sql/p08_q2_index.sql
+CREATE INDEX
+library_project=#

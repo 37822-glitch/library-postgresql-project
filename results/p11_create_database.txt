@@ -1,0 +1,3 @@
+library_project=# \i /tmp/library_sql/p11_create_database.sql
+CREATE DATABASE
+library_project=#

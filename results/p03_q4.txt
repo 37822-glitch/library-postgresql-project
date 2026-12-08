@@ -1,0 +1,10 @@
+library_project=# \i /tmp/library_sql/p03_q4.sql
+ copy_id | availability_status | page_count | average_pages_in_status
+---------+---------------------+------------+-------------------------
+       2 | available           |        432 |                  380.00
+       4 | available           |        328 |                  380.00
+       1 | loaned              |        328 |                  328.00
+       3 | reserved            |        432 |                  432.00
+(4 rows)
+
+library_project=#

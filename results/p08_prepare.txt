@@ -1,0 +1,6 @@
+library_project=# \i /tmp/library_sql/p08_prepare.sql
+ANALYZE
+ANALYZE
+ANALYZE
+ANALYZE
+library_project=#

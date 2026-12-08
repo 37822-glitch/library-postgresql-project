@@ -1,0 +1,9 @@
+library_restored=# \i /tmp/library_sql/p11_books_restored.sql
+ book_id |     isbn      |        title        | publication_year | language_code | page_count | publisher_id | category_id
+---------+---------------+---------------------+------------------+---------------+------------+--------------+-------------
+       1 | 9780451524935 | 1984                |             1949 | en            |        328 |            1 |           1
+       2 | 9780141439518 | Pride and Prejudice |             1813 | en            |        432 |            2 |           2
+       3 | 9780060853983 | Good Omens          |             1990 | en            |        432 |            3 |           3
+(3 rows)
+
+library_restored=#

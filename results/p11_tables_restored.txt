@@ -1,0 +1,17 @@
+library_restored=# \i /tmp/library_sql/p11_tables_restored.sql
+  database_name   | schema_name |  table_name
+------------------+-------------+--------------
+ library_restored | public      | authors
+ library_restored | public      | book_authors
+ library_restored | public      | book_copies
+ library_restored | public      | books
+ library_restored | public      | categories
+ library_restored | public      | fines
+ library_restored | public      | loans
+ library_restored | public      | members
+ library_restored | public      | publishers
+ library_restored | public      | reservations
+ library_restored | public      | staff
+(11 rows)
+
+library_restored=#

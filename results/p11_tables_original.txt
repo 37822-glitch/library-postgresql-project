@@ -1,0 +1,17 @@
+library_project=# \i /tmp/library_sql/p11_tables_original.sql
+  database_name  | schema_name |  table_name
+-----------------+-------------+--------------
+ library_project | public      | authors
+ library_project | public      | book_authors
+ library_project | public      | book_copies
+ library_project | public      | books
+ library_project | public      | categories
+ library_project | public      | fines
+ library_project | public      | loans
+ library_project | public      | members
+ library_project | public      | publishers
+ library_project | public      | reservations
+ library_project | public      | staff
+(11 rows)
+
+library_project=#

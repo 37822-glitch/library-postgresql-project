@@ -1,0 +1,26 @@
+library_project=# \i /tmp/library_sql/p09_t8_keys.sql
+  table_name  |            definition
+--------------+----------------------------------
+ authors      | PRIMARY KEY (author_id)
+ book_authors | PRIMARY KEY (book_id, author_id)
+ book_authors | UNIQUE (book_id, author_order)
+ book_copies  | UNIQUE (inventory_code)
+ book_copies  | PRIMARY KEY (copy_id)
+ books        | UNIQUE (isbn)
+ books        | PRIMARY KEY (book_id)
+ categories   | UNIQUE (name)
+ categories   | PRIMARY KEY (category_id)
+ fines        | UNIQUE (loan_id)
+ fines        | PRIMARY KEY (fine_id)
+ loans        | PRIMARY KEY (loan_id)
+ members      | UNIQUE (email)
+ members      | UNIQUE (phone)
+ members      | PRIMARY KEY (member_id)
+ publishers   | UNIQUE (name)
+ publishers   | PRIMARY KEY (publisher_id)
+ reservations | PRIMARY KEY (reservation_id)
+ staff        | UNIQUE (email)
+ staff        | PRIMARY KEY (staff_id)
+(20 rows)
+
+library_project=#

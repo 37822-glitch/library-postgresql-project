@@ -1,0 +1,12 @@
+library_project=# \i /tmp/library_sql/p10_loaded.sql
+       server_started_at
+-------------------------------
+ 2026-12-03 13:52:30.246586+00
+(1 row)
+
+ shared_preload_libraries
+--------------------------
+ pg_stat_statements
+(1 row)
+
+library_project=#

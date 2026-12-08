@@ -1,0 +1,10 @@
+library_project=# \i /tmp/library_sql/p04_q7.sql
+ copy_id | book_id | inventory_code | second_copy_code
+---------+---------+----------------+------------------
+       1 |       1 | LIB-1984-001   | LIB-1984-002
+       4 |       1 | LIB-1984-002   | LIB-1984-002
+       2 |       2 | LIB-PP-001     |
+       3 |       3 | LIB-GO-001     |
+(4 rows)
+
+library_project=#

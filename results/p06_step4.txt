@@ -1,0 +1,16 @@
+library_project=# \i /tmp/library_sql/p06_step4.sql
+BEGIN
+SET
+ visible_members
+-----------------
+               3
+(1 row)
+
+ book_id |      title
+---------+-----------------
+       1 | 1984 (verified)
+(1 row)
+
+UPDATE 1
+ROLLBACK
+library_project=#

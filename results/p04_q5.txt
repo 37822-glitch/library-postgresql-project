@@ -1,0 +1,9 @@
+library_project=# \i /tmp/library_sql/p04_q5.sql
+ loan_id | loan_date  | earliest_loan_date
+---------+------------+--------------------
+       2 | 2026-07-01 | 2026-07-01
+       1 | 2026-08-01 | 2026-07-01
+       3 | 2026-08-10 | 2026-07-01
+(3 rows)
+
+library_project=#

@@ -1,0 +1,7 @@
+library_project=# \i /tmp/library_sql/p09_t2.sql
+ current_user
+--------------
+ postgres
+(1 row)
+
+library_project=#

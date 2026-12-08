@@ -1,0 +1,28 @@
+library_project=# \i /tmp/library_sql/p09_t8_checks.sql
+  table_name  |                                     definition
+--------------+-------------------------------------------------------------------------------------
+ book_authors | CHECK (author_order > 0)
+ book_copies  | CHECK (availability_status::text = ANY (ARRAY['available'::character varying, 'loan.
+              |.ed'::character varying, 'reserved'::character varying, 'maintenance'::character var.
+              |.ying]::text[]))
+ book_copies  | CHECK (condition_status::text = ANY (ARRAY['good'::character varying, 'worn'::chara.
+              |.cter varying, 'damaged'::character varying]::text[]))
+ books        | CHECK (page_count > 0)
+ books        | CHECK (publication_year >= 1450 AND publication_year <= 2100)
+ fines        | CHECK (amount > 0::numeric)
+ fines        | CHECK (paid_on IS NULL OR paid_on >= assessed_on)
+ fines        | CHECK (status::text <> 'paid'::text OR paid_on IS NOT NULL)
+ fines        | CHECK (status::text = ANY (ARRAY['unpaid'::character varying, 'paid'::character var.
+              |.ying, 'waived'::character varying]::text[]))
+ loans        | CHECK (due_date >= loan_date)
+ loans        | CHECK (returned_date IS NULL OR returned_date >= loan_date)
+ loans        | CHECK (status::text = ANY (ARRAY['active'::character varying, 'returned'::character.
+              |. varying, 'overdue'::character varying, 'lost'::character varying]::text[]))
+ members      | CHECK (membership_status::text = ANY (ARRAY['active'::character varying, 'suspended.
+              |.'::character varying, 'expired'::character varying]::text[]))
+ reservations | CHECK (fulfilled_at IS NULL OR fulfilled_at >= reservation_date)
+ reservations | CHECK (status::text = ANY (ARRAY['queued'::character varying, 'fulfilled'::characte.
+              |.r varying, 'cancelled'::character varying, 'expired'::character varying]::text[]))
+(15 rows)
+
+library_project=#

@@ -1,0 +1,11 @@
+library_project=# \i /tmp/library_sql/p06_step1.sql
+BEGIN
+SET
+ visible_books
+---------------
+             3
+(1 row)
+
+INSERT 0 1
+ROLLBACK
+library_project=#

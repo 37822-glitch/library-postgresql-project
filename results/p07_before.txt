@@ -1,0 +1,7 @@
+library_project=# \i /tmp/library_sql/p07_before.sql
+ loan_id | loan_status | returned_date | copy_status | fine_status | amount | paid_on
+---------+-------------+---------------+-------------+-------------+--------+---------
+       1 | overdue     |               | loaned      | unpaid      |  12.50 |
+(1 row)
+
+library_project=#

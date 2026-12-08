@@ -1,0 +1,7 @@
+library_project=# \i /tmp/library_sql/p09_t3.sql
+ current_database
+------------------
+ library_project
+(1 row)
+
+library_project=#

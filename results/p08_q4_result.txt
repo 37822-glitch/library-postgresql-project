@@ -1,0 +1,9 @@
+library_project=# \i /tmp/library_sql/p08_q4_result.sql
+ loan_id |  status  | loan_date  | latest_date_in_status
+---------+----------+------------+-----------------------
+       2 | returned | 2026-07-01 | 2026-08-10
+       1 | returned | 2026-08-01 | 2026-08-10
+       3 | returned | 2026-08-10 | 2026-08-10
+(3 rows)
+
+library_project=#

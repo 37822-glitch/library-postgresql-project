@@ -1,0 +1,26 @@
+library_project=# \i /tmp/library_sql/p09_t5_privileges.sql
+   group_role    |  table_name  |           privileges
+-----------------+--------------+--------------------------------
+ librarians      | authors      | DELETE, INSERT, SELECT, UPDATE
+ librarians      | book_authors | DELETE, INSERT, SELECT, UPDATE
+ librarians      | book_copies  | DELETE, INSERT, SELECT, UPDATE
+ librarians      | books        | DELETE, INSERT, SELECT, UPDATE
+ librarians      | categories   | DELETE, INSERT, SELECT, UPDATE
+ librarians      | fines        | DELETE, INSERT, SELECT, UPDATE
+ librarians      | loans        | DELETE, INSERT, SELECT, UPDATE
+ librarians      | members      | DELETE, INSERT, SELECT, UPDATE
+ librarians      | publishers   | DELETE, INSERT, SELECT, UPDATE
+ librarians      | reservations | DELETE, INSERT, SELECT, UPDATE
+ librarians      | staff        | DELETE, INSERT, SELECT, UPDATE
+ library_members | authors      | SELECT
+ library_members | book_authors | SELECT
+ library_members | book_copies  | SELECT
+ library_members | books        | SELECT
+ library_members | categories   | SELECT
+ library_members | fines        | SELECT
+ library_members | loans        | SELECT
+ library_members | publishers   | SELECT
+ library_members | reservations | DELETE, INSERT, SELECT, UPDATE
+(20 rows)
+
+library_project=#

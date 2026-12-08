@@ -1,0 +1,3 @@
+library_project=# \i /tmp/library_sql/p01_export2.sql
+COPY 3
+library_project=#

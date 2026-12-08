@@ -1,0 +1,6 @@
+library_project=# \i /tmp/library_sql/p06_step0.sql
+GRANT
+GRANT
+GRANT
+GRANT
+library_project=#

@@ -1,0 +1,9 @@
+library_project=# \i /tmp/library_sql/p08_q5_result.sql
+ book_id |        title        | page_count | page_rank
+---------+---------------------+------------+-----------
+       2 | Pride and Prejudice |        432 |         1
+       3 | Good Omens          |        432 |         1
+       1 | 1984                |        328 |         3
+(3 rows)
+
+library_project=#

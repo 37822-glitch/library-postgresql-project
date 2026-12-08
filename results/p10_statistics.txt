@@ -1,0 +1,17 @@
+library_project=# \i /tmp/library_sql/p10_statistics.sql
+-[ RECORD 1 ]----+----------------------------------------
+database_name    | library_project
+user_name        | postgres
+queryid          | 101214563312147996
+query            | SELECT book_id, title, publication_year+
+                 | FROM public.books WHERE book_id = $1
+calls            | 5
+rows             | 5
+total_exec_ms    | 0.099000
+mean_exec_ms     | 0.019800
+min_exec_ms      | 0.006333
+max_exec_ms      | 0.066251
+shared_blks_hit  | 4
+shared_blks_read | 1
+
+library_project=#

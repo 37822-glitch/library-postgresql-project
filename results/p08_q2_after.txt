@@ -1,0 +1,13 @@
+library_project=# \i /tmp/library_sql/p08_q2_after.sql
+                                                 QUERY PLAN
+------------------------------------------------------------------------------------------------------------
+ WindowAgg  (cost=1.05..1.11 rows=3 width=45) (actual time=0.053..0.058 rows=3 loops=1)
+   ->  Sort  (cost=1.05..1.06 rows=3 width=13) (actual time=0.032..0.033 rows=3 loops=1)
+         Sort Key: assessed_on, fine_id
+         Sort Method: quicksort  Memory: 25kB
+         ->  Seq Scan on fines  (cost=0.00..1.03 rows=3 width=13) (actual time=0.016..0.018 rows=3 loops=1)
+ Planning Time: 0.438 ms
+ Execution Time: 0.110 ms
+(7 rows)
+
+library_project=#

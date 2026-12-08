@@ -1,0 +1,10 @@
+library_project=# \i /tmp/library_sql/p09_t5_membership.sql
+   group_role    |   member_role   | admin_option | inherit_option | set_option
+-----------------+-----------------+--------------+----------------+------------
+ librarians      | librarian_1     | f            | t              | t
+ librarians      | librarian_2     | f            | t              | t
+ library_members | member_reader_1 | f            | t              | t
+ library_members | member_reader_2 | f            | t              | t
+(4 rows)
+
+library_project=#

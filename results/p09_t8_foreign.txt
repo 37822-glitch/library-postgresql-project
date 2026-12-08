@@ -1,0 +1,17 @@
+library_project=# \i /tmp/library_sql/p09_t8_foreign.sql
+  table_name  |                            definition
+--------------+-------------------------------------------------------------------
+ book_authors | FOREIGN KEY (author_id) REFERENCES authors(author_id)
+ book_authors | FOREIGN KEY (book_id) REFERENCES books(book_id) ON DELETE CASCADE
+ book_copies  | FOREIGN KEY (book_id) REFERENCES books(book_id)
+ books        | FOREIGN KEY (category_id) REFERENCES categories(category_id)
+ books        | FOREIGN KEY (publisher_id) REFERENCES publishers(publisher_id)
+ fines        | FOREIGN KEY (loan_id) REFERENCES loans(loan_id)
+ loans        | FOREIGN KEY (copy_id) REFERENCES book_copies(copy_id)
+ loans        | FOREIGN KEY (member_id) REFERENCES members(member_id)
+ loans        | FOREIGN KEY (processed_by_staff_id) REFERENCES staff(staff_id)
+ reservations | FOREIGN KEY (book_id) REFERENCES books(book_id)
+ reservations | FOREIGN KEY (member_id) REFERENCES members(member_id)
+(11 rows)
+
+library_project=#

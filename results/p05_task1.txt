@@ -1,0 +1,10 @@
+library_project=# \i /tmp/library_sql/p05_task1.sql
+CREATE ROLE
+CREATE ROLE
+     rolname     | rolinherit
+-----------------+------------
+ librarians      | f
+ library_members | t
+(2 rows)
+
+library_project=#

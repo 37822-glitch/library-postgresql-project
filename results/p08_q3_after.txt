@@ -1,0 +1,16 @@
+library_project=# \i /tmp/library_sql/p08_q3_after.sql
+                                                    QUERY PLAN
+------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=1.14..1.15 rows=3 width=28) (actual time=0.034..0.034 rows=3 loops=1)
+   Sort Key: (row_number() OVER (?))
+   Sort Method: quicksort  Memory: 25kB
+   ->  WindowAgg  (cost=1.05..1.11 rows=3 width=28) (actual time=0.025..0.028 rows=3 loops=1)
+         ->  Sort  (cost=1.05..1.06 rows=3 width=20) (actual time=0.019..0.020 rows=3 loops=1)
+               Sort Key: publication_year, book_id
+               Sort Method: quicksort  Memory: 25kB
+               ->  Seq Scan on books  (cost=0.00..1.03 rows=3 width=20) (actual time=0.013..0.014 rows=3 loops=1)
+ Planning Time: 0.329 ms
+ Execution Time: 0.072 ms
+(10 rows)
+
+library_project=#

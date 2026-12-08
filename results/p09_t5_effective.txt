@@ -1,0 +1,10 @@
+library_project=# \i /tmp/library_sql/p09_t5_effective.sql
+     rolname     | schema_usage | read_books | update_books | reserve | read_members
+-----------------+--------------+------------+--------------+---------+--------------
+ librarian_1     | t            | t          | t            | t       | t
+ librarian_2     | t            | t          | t            | t       | t
+ member_reader_1 | t            | t          | f            | t       | f
+ member_reader_2 | t            | t          | f            | t       | f
+(4 rows)
+
+library_project=#

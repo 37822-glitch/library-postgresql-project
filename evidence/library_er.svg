@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1360" viewBox="0 0 1450 1360">
+<rect width="1450" height="1360" fill="white"/>
+<g fill="none" stroke="#526576" stroke-width="2.5">
+<path d="M420 125 H530"/>
+<path d="M710 420 V240"/>
+<path d="M420 495 H530"/>
+<path d="M420 855 H475 V575 H530"/>
+<path d="M710 660 V780"/>
+<path d="M890 870 H1000"/>
+<path d="M1360 135 H1390 V820 H1360"/>
+<path d="M1180 630 V780"/>
+<path d="M1180 990 V1130"/>
+<path d="M530 625 H455 V1200 H530"/>
+<path d="M1000 550 H925 V1250 H890"/>
+</g>
+<g font-family="Arial" font-size="22" fill="#173047">
+<text x="430" y="110" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="478" y="110" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="723" y="400" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="723" y="270" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="430" y="480" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="478" y="480" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="430" y="840" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="478" y="560" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="723" y="690" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="723" y="765" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="900" y="853" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="948" y="853" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="1371" y="175" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="1371" y="803" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="1193" y="660" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="1193" y="765" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="1193" y="1020" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="1193" y="1115" stroke="white" stroke-width="5" paint-order="stroke">0..1</text>
+<text x="490" y="610" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="478" y="1185" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+<text x="963" y="535" stroke="white" stroke-width="5" paint-order="stroke">1</text>
+<text x="900" y="1230" stroke="white" stroke-width="5" paint-order="stroke">0..N</text>
+</g>
+<rect x="60" y="60" width="360" height="150" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="60" y="60" width="360" height="48" fill="#173047"/>
+<text x="75" y="93" fill="white" font-family="Arial" font-size="27" font-weight="bold">authors</text>
+<text x="75" y="143" fill="#173047" font-family="Arial" font-size="24">PK author_id</text>
+<rect x="530" y="60" width="360" height="180" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="530" y="60" width="360" height="48" fill="#173047"/>
+<text x="545" y="93" fill="white" font-family="Arial" font-size="27" font-weight="bold">book_authors</text>
+<text x="545" y="143" fill="#173047" font-family="Arial" font-size="24">PK/FK book_id</text>
+<text x="545" y="174" fill="#173047" font-family="Arial" font-size="24">PK/FK author_id</text>
+<text x="545" y="205" fill="#173047" font-family="Arial" font-size="24">UQ (book_id, author_order)</text>
+<rect x="1000" y="60" width="360" height="150" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="1000" y="60" width="360" height="48" fill="#173047"/>
+<text x="1015" y="93" fill="white" font-family="Arial" font-size="27" font-weight="bold">staff</text>
+<text x="1015" y="143" fill="#173047" font-family="Arial" font-size="24">PK staff_id</text>
+<text x="1015" y="174" fill="#173047" font-family="Arial" font-size="24">UQ email</text>
+<rect x="60" y="420" width="360" height="150" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="60" y="420" width="360" height="48" fill="#173047"/>
+<text x="75" y="453" fill="white" font-family="Arial" font-size="27" font-weight="bold">publishers</text>
+<text x="75" y="503" fill="#173047" font-family="Arial" font-size="24">PK publisher_id</text>
+<text x="75" y="534" fill="#173047" font-family="Arial" font-size="24">UQ name</text>
+<rect x="530" y="420" width="360" height="240" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="530" y="420" width="360" height="48" fill="#173047"/>
+<text x="545" y="453" fill="white" font-family="Arial" font-size="27" font-weight="bold">books</text>
+<text x="545" y="503" fill="#173047" font-family="Arial" font-size="24">PK book_id</text>
+<text x="545" y="534" fill="#173047" font-family="Arial" font-size="24">UQ isbn</text>
+<text x="545" y="565" fill="#173047" font-family="Arial" font-size="24">FK publisher_id</text>
+<text x="545" y="596" fill="#173047" font-family="Arial" font-size="24">FK category_id</text>
+<rect x="1000" y="420" width="360" height="210" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="1000" y="420" width="360" height="48" fill="#173047"/>
+<text x="1015" y="453" fill="white" font-family="Arial" font-size="27" font-weight="bold">members</text>
+<text x="1015" y="503" fill="#173047" font-family="Arial" font-size="24">PK member_id</text>
+<text x="1015" y="534" fill="#173047" font-family="Arial" font-size="24">UQ email</text>
+<text x="1015" y="565" fill="#173047" font-family="Arial" font-size="24">UQ phone</text>
+<rect x="60" y="780" width="360" height="150" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="60" y="780" width="360" height="48" fill="#173047"/>
+<text x="75" y="813" fill="white" font-family="Arial" font-size="27" font-weight="bold">categories</text>
+<text x="75" y="863" fill="#173047" font-family="Arial" font-size="24">PK category_id</text>
+<text x="75" y="894" fill="#173047" font-family="Arial" font-size="24">UQ name</text>
+<rect x="530" y="780" width="360" height="180" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="530" y="780" width="360" height="48" fill="#173047"/>
+<text x="545" y="813" fill="white" font-family="Arial" font-size="27" font-weight="bold">book_copies</text>
+<text x="545" y="863" fill="#173047" font-family="Arial" font-size="24">PK copy_id</text>
+<text x="545" y="894" fill="#173047" font-family="Arial" font-size="24">FK book_id</text>
+<text x="545" y="925" fill="#173047" font-family="Arial" font-size="24">UQ inventory_code</text>
+<rect x="1000" y="780" width="360" height="210" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="1000" y="780" width="360" height="48" fill="#173047"/>
+<text x="1015" y="813" fill="white" font-family="Arial" font-size="27" font-weight="bold">loans</text>
+<text x="1015" y="863" fill="#173047" font-family="Arial" font-size="24">PK loan_id</text>
+<text x="1015" y="894" fill="#173047" font-family="Arial" font-size="24">FK copy_id</text>
+<text x="1015" y="925" fill="#173047" font-family="Arial" font-size="24">FK member_id</text>
+<text x="1015" y="956" fill="#173047" font-family="Arial" font-size="24">FK processed_by_staff_id</text>
+<rect x="530" y="1130" width="360" height="180" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="530" y="1130" width="360" height="48" fill="#173047"/>
+<text x="545" y="1163" fill="white" font-family="Arial" font-size="27" font-weight="bold">reservations</text>
+<text x="545" y="1213" fill="#173047" font-family="Arial" font-size="24">PK reservation_id</text>
+<text x="545" y="1244" fill="#173047" font-family="Arial" font-size="24">FK book_id</text>
+<text x="545" y="1275" fill="#173047" font-family="Arial" font-size="24">FK member_id</text>
+<rect x="1000" y="1130" width="360" height="150" fill="white" stroke="#173047" stroke-width="2"/>
+<rect x="1000" y="1130" width="360" height="48" fill="#173047"/>
+<text x="1015" y="1163" fill="white" font-family="Arial" font-size="27" font-weight="bold">fines</text>
+<text x="1015" y="1213" fill="#173047" font-family="Arial" font-size="24">PK fine_id</text>
+<text x="1015" y="1244" fill="#173047" font-family="Arial" font-size="24">FK/UQ loan_id</text>
+</svg>

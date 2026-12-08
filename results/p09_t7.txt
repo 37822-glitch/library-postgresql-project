@@ -1,0 +1,57 @@
+library_project=# \i /tmp/library_sql/p09_t7.sql
+  table_name  |      column_name
+--------------+-----------------------
+ authors      | author_id
+ authors      | full_name
+ book_authors | book_id
+ book_authors | author_id
+ book_authors | author_order
+ book_copies  | copy_id
+ book_copies  | book_id
+ book_copies  | inventory_code
+ book_copies  | acquired_on
+ book_copies  | condition_status
+ book_copies  | availability_status
+ books        | book_id
+ books        | isbn
+ books        | title
+ books        | publication_year
+ books        | language_code
+ books        | page_count
+ books        | publisher_id
+ books        | category_id
+ categories   | category_id
+ categories   | name
+ fines        | fine_id
+ fines        | loan_id
+ fines        | amount
+ fines        | assessed_on
+ fines        | status
+ loans        | loan_id
+ loans        | copy_id
+ loans        | member_id
+ loans        | processed_by_staff_id
+ loans        | loan_date
+ loans        | due_date
+ loans        | status
+ members      | member_id
+ members      | full_name
+ members      | email
+ members      | phone
+ members      | join_date
+ members      | membership_status
+ publishers   | publisher_id
+ publishers   | name
+ reservations | reservation_id
+ reservations | book_id
+ reservations | member_id
+ reservations | reservation_date
+ reservations | status
+ staff        | staff_id
+ staff        | full_name
+ staff        | email
+ staff        | job_title
+ staff        | hire_date
+(51 rows)
+
+library_project=#

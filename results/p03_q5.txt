@@ -1,0 +1,9 @@
+library_project=# \i /tmp/library_sql/p03_q5.sql
+ book_id |        title        | publication_year | publication_order
+---------+---------------------+------------------+-------------------
+       2 | Pride and Prejudice |             1813 |                 1
+       1 | 1984                |             1949 |                 2
+       3 | Good Omens          |             1990 |                 3
+(3 rows)
+
+library_project=#

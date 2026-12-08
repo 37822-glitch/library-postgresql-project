@@ -1,0 +1,12 @@
+library_project=# \i /tmp/library_sql/p09_t4.sql
+     rolname     | login | inherit | superuser | create_db | create_role
+-----------------+-------+---------+-----------+-----------+-------------
+ librarian_1     | t     | t       | f         | f         | f
+ librarian_2     | t     | t       | f         | f         | f
+ librarians      | f     | f       | f         | f         | f
+ library_members | f     | t       | f         | f         | f
+ member_reader_1 | t     | t       | f         | f         | f
+ member_reader_2 | t     | t       | f         | f         | f
+(6 rows)
+
+library_project=#

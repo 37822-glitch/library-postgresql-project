@@ -1,0 +1,13 @@
+library_project=# \i /tmp/library_sql/p10_config.sql
+ shared_preload_libraries
+--------------------------
+
+(1 row)
+
+ALTER SYSTEM
+ pg_reload_conf
+----------------
+ t
+(1 row)
+
+library_project=#

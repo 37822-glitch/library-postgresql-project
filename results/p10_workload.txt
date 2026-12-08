@@ -1,0 +1,27 @@
+library_project=# \i /tmp/library_sql/p10_workload.sql
+ book_id | title | publication_year
+---------+-------+------------------
+       1 | 1984  |             1949
+(1 row)
+
+ book_id |        title        | publication_year
+---------+---------------------+------------------
+       2 | Pride and Prejudice |             1813
+(1 row)
+
+ book_id |   title    | publication_year
+---------+------------+------------------
+       3 | Good Omens |             1990
+(1 row)
+
+ book_id | title | publication_year
+---------+-------+------------------
+       1 | 1984  |             1949
+(1 row)
+
+ book_id |        title        | publication_year
+---------+---------------------+------------------
+       2 | Pride and Prejudice |             1813
+(1 row)
+
+library_project=#
